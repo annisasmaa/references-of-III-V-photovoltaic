@@ -1,0 +1,27 @@
+TY  - JOUR
+T1  - Simulation of p-type c-Si solar cells with metal oxides as carrier-selective contacts
+AU  - Liu, Xiaoning
+AU  - Huang, Qian
+AU  - Yang, Xiufang
+AU  - Zhou, Jiakai
+AU  - Ren, Chengchao
+AU  - Su, Xianglin
+AU  - Xu, Zhiyuan
+AU  - Zhao, Ying
+AU  - Hou, Guofu
+JO  - Solar Energy
+VL  - 240
+SP  - 84
+EP  - 89
+PY  - 2022
+DA  - 2022/07/01/
+SN  - 0038-092X
+DO  - https://doi.org/10.1016/j.solener.2022.05.030
+UR  - https://www.sciencedirect.com/science/article/pii/S0038092X22003619
+KW  - AFORS-HET
+KW  - ZnO
+KW  - MoO
+KW  - Crystalline silicon
+KW  - Carrier-selective contact
+AB  - The silicon heterojunction (SHJ) solar cell has been one of the most promising candidates for the photovoltaic (PV) market because of its high efficiency, simple structure and mature fabrication process. By replacing the p-type and n-type doped silicon layers with metal oxides, the so-called dopant-free asymmetric heterocontacts (DASH) solar cell can be formed, which will be easy to achieve full-surface passivation and selective carrier transport. In this study, the AFORS-HET software was used to simulate the Ag grid/ITO/ZnO/c-Si(p)/MoOX/Ag device configuration, in which ZnO was used as electron-selective contact and MoOX as hole-selective contact. The influence of work function (WF) of MoOX layer, thickness and doping concentration of ZnO layer, doping concentration of crystalline silicon (c-Si) layer on the device performance were investigated. The simulation results demonstrated that the application of ZnO layer and MoOX layer as carrier-selective layers can significantly increase the open-circuit voltage (VOC) and short-circuit current density (JSC). After a series of optimization, the simulated champion conversion efficiency (Eff) can reach 27.64 %, which will provide meaningful information for subsequent experiment research of DASH solar cells.
+ER  - 

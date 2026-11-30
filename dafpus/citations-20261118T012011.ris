@@ -1,0 +1,26 @@
+Provider: Silverchair
+Database: AIPPublishing
+Content: text/plain; charset="UTF-8"
+
+TY  - JOUR
+AU  - Vurgaftman, I.
+AU  - Meyer, J. R.
+AU  - Ram-Mohan, L. R.
+T1  - Band parameters for III–V compound semiconductors and their alloys
+PY  - 2001
+Y1  - 2001/06/01
+DO  - 10.1063/1.1368156
+JO  - Journal of Applied Physics
+JA  - J. Appl. Phys.
+VL  - 89
+IS  - 11
+SP  - 5815
+EP  - 5875
+SN  - 0021-8979
+AB  - We present a comprehensive, up-to-date compilation of band parameters for the technologically important III–V zinc blende and wurtzite compound semiconductors: GaAs, GaSb, GaP, GaN, AlAs, AlSb, AlP, AlN, InAs, InSb, InP, and InN, along with their ternary and quaternary alloys. Based on a review of the existing literature, complete and consistent parameter sets are given for all materials. Emphasizing the quantities required for band structure calculations, we tabulate the direct and indirect energy gaps, spin-orbit, and crystal-field splittings, alloy bowing parameters, effective masses for electrons, heavy, light, and split-off holes, Luttinger parameters, interband momentum matrix elements, and deformation potentials, including temperature and alloy-composition dependences where available. Heterostructure band offsets are also given, on an absolute scale that allows any material to be aligned relative to any other.
+Y2  - 11/18/2026
+UR  - https://doi.org/10.1063/1.1368156
+ER  - 
+
+
+

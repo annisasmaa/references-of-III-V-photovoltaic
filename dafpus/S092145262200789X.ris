@@ -1,0 +1,21 @@
+TY  - JOUR
+T1  - AFORS-HET simulation for investigating the performance of ZnO/n-CdS/p-CdTe /Ag solar cell depending on CdTe acceptor concentration and temperature
+AU  - Metin, Bengul
+AU  - Kavasoglu, Nese
+AU  - Kavasoglu, A. Sertap
+JO  - Physica B: Condensed Matter
+VL  - 649
+SP  - 414504
+PY  - 2023
+DA  - 2023/01/15/
+SN  - 0921-4526
+DO  - https://doi.org/10.1016/j.physb.2022.414504
+UR  - https://www.sciencedirect.com/science/article/pii/S092145262200789X
+KW  - Simulation
+KW  - AFORS-HET
+KW  - ZnO/n-CdS/p-CdTe /Ag solar cell
+KW  - Electrical characterization
+KW  - I–V analysis
+KW  - Device physics
+AB  - In this study, a single junction dc photovoltaic solar cell simulation was carried out. ZnO/n-CdS/p-CdTe/Ag cell properties were investigated through the recognized ‘Automatic Heterostructure Simulation (AFORS-HET)'. In the theoretical simulation process, the temperature was between 200 K and 400 K and the acceptor concentration of the CdTe layer was in the range of 1014 cm−3-1019 cm−3. The variation of Voc (open circuit voltage), Jsc (short circuit current density), FF (filling factor) and η (efficiency) values with T (temperature) and Na (acceptor concentration) were investigated. It was observed that as Na increased, Voc values increased and Jsc values decreased. Voc, FF and η decreased as the temperature was increased. Also, the sensitivity of FF to Na increased for acceptor concentration values greater than 1018 cm−3. It has been also shown that the filling factor decreased with photovoltaic current. ZnO/n-CdS/p-CdTe/Ag cells with an acceptor concentration greater than 1018 cm−3 exhibited high efficiency for all studied temperatures.
+ER  - 
